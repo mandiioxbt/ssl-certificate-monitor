@@ -1,12 +1,12 @@
-# Ssl Certificate Monitor
+# SSL Certificate Monitor
 
-SSL/TL certificate monitoring with expiration alerts.
+SSL/TLS certificate monitoring with expiration alerts and validation.
 
 ## Features
-- Auto-discovery of certificates
-- Expiration alerting (30/14/7/1 days)
+- Auto-discover certificates from domains
+- Expiration alerts (30/14/7/1 days)
 - Certificate chain validation
-- OCSP stapling check
+- OCSP stapling verification
 
 ## CLI
 ```bash
@@ -14,5 +14,4 @@ ssl-monitor scan --domains example.com,api.example.com
 ssl-monitor watch --alert slack --threshold 30d
 ```
 
-## License
-MIT
+## License: MIT
